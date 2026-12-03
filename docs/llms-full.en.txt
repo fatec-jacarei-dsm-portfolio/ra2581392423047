@@ -78,6 +78,10 @@ Management and control of class attendance data, formatting and organizing class
 
 Period: 2023-02 - present
 
+Started in 2023 at Fatec São José dos Campos
+
+Class of the 1st semester of 2024 at Fatec Jacareí
+
 Expected completion in 2027
 
 6th semester
@@ -177,7 +181,6 @@ Computing course, working as a teaching assistant helping teachers and students 
 # Luiz Felipe dos Santos
 
 São José dos Campos / Jacareí
-https://fatec-jacarei-dsm-portfolio.github.io/ra2581392423047/en/contact
 github.com/felipe-sant
 linkedin.com/in/lfelipesant
 
@@ -209,6 +212,7 @@ Responsible for managing and controlling class absences, with periodic follow-up
 
 **Fatec – Faculdade de Tecnologia do Estado de São Paulo** (2023 – 2027) — In progress, 6th semester
 Technologist Degree in Multiplatform Software Development — expected completion in 2027
+Started in 2023 at Fatec São José dos Campos; class of the 1st semester of 2024 at Fatec Jacareí
 
 Solid knowledge of TypeScript and frameworks such as React, with experience in SQL and NoSQL databases, consuming and integrating internal and external APIs, object-oriented programming and good code organization practices (including automated testing). Development of academic projects and projects in partnership with companies using the Scrum agile methodology. In the 6th semester, I was the Scrum Master and main developer of ProconChat Jacareí, a WhatsApp chatbot built in partnership with PROCON Jacareí.
 
@@ -274,7 +278,7 @@ Flight route simulator between two points in Brazil, with the real path followin
 
 ## Context
 
-Academic project to practice geographic calculation and frontend-backend integration: simulating a real flight route between two random points in Brazil, taking the curvature of the Earth into account instead of a straight line on a Cartesian plane.
+Personal project to practice geographic calculation and frontend-backend integration: simulating a real flight route between two random points in Brazil, taking the curvature of the Earth into account instead of a straight line on a Cartesian plane.
 
 ## My role
 
@@ -529,7 +533,7 @@ Personal expense tracking application with full CRUD (create, list, edit and del
 
 ## Context
 
-Academic project to practice complete CRUD operations (create, list, edit, delete) with a NoSQL database, building both the frontend and the API.
+Personal project to practice complete CRUD operations (create, list, edit, delete) with a NoSQL database, building both the frontend and the API.
 
 ## My role
 
@@ -628,7 +632,7 @@ Unit converter for length, weight and temperature, with a simple interface and q
 
 ## Context
 
-Academic project to practice state and form handling in React: converting length, weight and temperature units between each other.
+Personal project to practice state and form handling in React: converting length, weight and temperature units between each other.
 
 ## My role
 
@@ -771,7 +775,7 @@ curl -X POST http://localhost:3000/api/match/predict \
 
 ## Project: ProconChat Jacareí
 
-WhatsApp chatbot that guides consumers through PROCON Jacareí's flows and books in-person appointments, with a web panel for the staff and local AI.
+6th-semester ABP: WhatsApp chatbot that guides consumers through PROCON Jacareí flows, with a web panel and local AI.
 
 **Fact sheet**
 
@@ -786,7 +790,6 @@ WhatsApp chatbot that guides consumers through PROCON Jacareí's flows and books
 **Links**
 
 - Repository: https://github.com/Steel-Hard/ProconChat_Jacarei
-- Demo: https://3.150.166.93.sslip.io
 
 **Gallery**
 
@@ -945,5 +948,324 @@ Open Claude Code in the repository and run `/team-setup`. The main session becom
 | `--check`        | Checks that the kit's catalog, files and profiles are consistent, without applying anything.              |
 
 Repositories of tools, scripts and content, with no detectable stack, use `--profile tooling`.
+
+---
+
+## Project: Covidinho
+
+1st-semester ABP: website with data and charts about long COVID in the Paraíba Valley, built with Vanguarda to support news stories.
+
+**Fact sheet**
+
+- Role: Full stack
+- Duration: 3 months
+- Team: 8 people
+- Status: Completed
+- Stack - Frontend: JavaScript, HTML5, CSS3, Jinja2
+- Stack - Backend: Python, Flask, MySQL
+- Stack - Infra and tooling: Figma, Git
+
+**Links**
+
+- Repository: https://github.com/Equipe-CodeLand/API-2023.1
+
+**Gallery**
+
+- Covidinho home page with the Long COVID title and virus illustrations
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP (integrated project-based learning, called API at Fatec São José dos Campos) of the 1st semester of Multiplatform Software Development, in 2023.1, with Team CodeLand. The partner was Vanguarda, which wanted an easy-to-use website with data about long COVID in the Paraíba Valley so journalists could write new stories.
+
+## My role
+
+I was a developer in the 8-person Scrum team, with 44 commits in the project:
+
+- I gathered sales data of drugs used against COVID and built the chart of those sales.
+- I set up the Flask site base: folder structure, base HTML and CSS, navigation bar, footer, logo and home page.
+- I organized the page CSS and handled almost all of the responsiveness, including the charts.
+- I implemented reading the CSV data files and kept the README with sprints, backlog and the steps to run the project.
+
+## Solution
+
+A website with pages about the disease, research and data by city, with charts built from public spreadsheets and a feedback form saved to the database.
+
+## Technical decisions
+
+Python backend with Flask and Jinja2 templates, MySQL database for the feedback and data read from CSV files. The frontend uses HTML, CSS and JavaScript, with no framework.
+
+## Outcome
+
+Project completed and delivered at the end of the semester, in 4 sprints. The code is in [Team CodeLand's repository](https://github.com/Equipe-CodeLand/API-2023.1).
+
+---
+
+## Project: CallNet
+
+2nd-semester ABP: support ticket system for fixed internet, with customer, agent and administrator screens and reports.
+
+**Fact sheet**
+
+- Role: Full stack
+- Duration: 3 months
+- Team: 7 people
+- Status: Completed
+- Stack - Frontend: TypeScript, React, Materialize CSS, React Google Charts
+- Stack - Backend: TypeScript, Node.js, Express, TypeORM, MySQL, JWT
+- Stack - Infra and tooling: Figma, Git
+
+**Links**
+
+- Repository: https://github.com/Equipe-CodeLand/API-2023.2
+
+**Gallery**
+
+- CallNet login screen with the globe logo and the email and password fields
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP (called API at Fatec São José dos Campos) of the 2nd semester of Multiplatform Software Development, in 2023.2, with Team CodeLand. The challenge was a service call management system, with planning, tracking and control of support. CallNet focuses on fixed internet problems.
+
+## My role
+
+I was a full stack developer in the 7-person team, with 33 commits across frontend and backend:
+
+- I built the header with a hamburger menu and links that change with the page.
+- I built the login screen and, on the backend, the email and password check and the user type check.
+- I built the customer and administrator home screens, the customer's common problems section, and standardized the CSS of the three views.
+- I built the administrator report, with charts of tickets by priority, topic and shift and of average time, connected to the database and filtered by topic and period.
+
+## Solution
+
+A web system with three views (customer, agent and administrator) to open, handle and follow tickets, plus analytical reports for the administrator.
+
+## Technical decisions
+
+Frontend in React with TypeScript and Materialize CSS, with React Google Charts. Backend in Node.js with Express, TypeORM and MySQL, with JWT authentication. Frontend and backend live in separate repositories: [frontend](https://github.com/Equipe-CodeLand/API-2023.2-Front-End) and [backend](https://github.com/Equipe-CodeLand/API-2023.2-Back-End).
+
+## Outcome
+
+Project completed in 4 sprints, with each sprint's report in the [main repository](https://github.com/Equipe-CodeLand/API-2023.2).
+
+---
+
+## Project: Asset Management
+
+3rd-semester ABP: company asset management platform, with registration, maintenance history, dashboard and expiration alerts.
+
+**Fact sheet**
+
+- Role: Full stack
+- Duration: 3 months
+- Team: 7 people
+- Status: Completed
+- Stack - Frontend: TypeScript, React, CSS Modules, Bootstrap
+- Stack - Backend: Java, Spring Boot, Spring Security, MySQL, JWT
+- Stack - Infra and tooling: Maven, Figma, Git
+
+**Links**
+
+- Repository: https://github.com/Equipe-CodeLand/API-2024.1
+
+**Gallery**
+
+- Asset list with status filters and an expired, available or busy badge on each item
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP (called API at Fatec São José dos Campos) of the 3rd semester of Multiplatform Software Development, in 2024.1, with Team CodeLand. The goal was a platform to manage a company's assets, with registration, maintenance history and a dashboard with indicators.
+
+## My role
+
+I was a full stack developer in the 7-person team, with over 100 commits across frontend and backend:
+
+- I set up the frontend base: routes, navigation bar with a hamburger menu and CSS Modules.
+- I built the asset pages (list, details, editing, upcoming maintenance and availability indicator) and the user pages (list, details and filters), connected to the backend.
+- On the Java backend, I created the asset and user listing routes and the asset update, and fixed the asset that did not become available again when maintenance ended.
+- I built the notification system for expired or soon-to-expire assets and for maintenance about to start or end, with history.
+
+## Solution
+
+A web platform to register assets and users, log maintenance, follow indicators on a dashboard and get expiration alerts.
+
+## Technical decisions
+
+Frontend in React with TypeScript, CSS Modules and Bootstrap. Backend in Java with Spring Boot (Web, Data JPA, Security and Mail), JWT and MySQL, with a stored procedure and a transaction in the asset update. Frontend and backend live in separate repositories: [frontend](https://github.com/Equipe-CodeLand/API-2024.1-Front-End) and [backend](https://github.com/Equipe-CodeLand/API-2024.1-Back-End).
+
+## Outcome
+
+Project completed in 4 sprints, with reports in the [main repository's wiki](https://github.com/Equipe-CodeLand/API-2024.1/wiki).
+
+---
+
+## Project: VitalU
+
+2nd-semester ABP, retaken at Fatec Jacareí: food tracker to log meals, calculate calories and follow daily intake.
+
+**Fact sheet**
+
+- Role: Full stack
+- Duration: 2 months
+- Team: 6 people
+- Status: Completed
+- Stack - Frontend: TypeScript, React, Vite, styled-components, Recharts
+- Stack - Backend: TypeScript, Node.js, Express, PostgreSQL, JWT
+- Stack - Infra and tooling: ESLint, Figma, Trello
+
+**Links**
+
+- Repository: https://github.com/Steel-Hard/VitalU
+
+**Gallery**
+
+- VitalU profile page with body data and the list of the day's foods
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP of the 2nd semester of Multiplatform Software Development, retaken at Fatec Jacareí in 2024.2 after my transfer, with the Steel Hard team. VitalU is a food tracker: the user logs body data and meals, and the system calculates calories and shows daily intake.
+
+## My role
+
+I was a full stack developer in the 6-person team, with 18 commits:
+
+- I built the profile page, with photo, name, information and the day's foods, adapted for tablets.
+- I connected the profile to the database and created the backend routes for user data and foods by date.
+- I built the list of foods eaten in the day, with navigation to previous days.
+- I built the sign-out button, the basal rate field and fixed the profile of users with no records.
+
+## Solution
+
+A web application to log meals and follow calories and daily intake in reports with charts.
+
+## Technical decisions
+
+Frontend in React with TypeScript, Vite, styled-components and charts with Recharts. Backend in Node.js with Express, PostgreSQL and JWT authentication. Frontend and backend live in the same [repository](https://github.com/Steel-Hard/VitalU).
+
+## Outcome
+
+Project delivered in 3 sprints, from September to October 2024.
+
+---
+
+## Project: Azimuth
+
+4th-semester ABP: mobile app that shows the location of buoys on a map in real time, with history and CSV reports.
+
+**Fact sheet**
+
+- Role: Mobile app developer
+- Duration: 3 months
+- Team: 5 people
+- Status: Completed
+- Stack - Frontend: TypeScript, React Native, Expo, Redux Toolkit, react-native-maps
+- Stack - Backend: TypeScript, Node.js, Express, GraphQL, MongoDB
+- Stack - Infra and tooling: Jest, Arduino
+
+**Links**
+
+- Repository: https://github.com/jacksonrcmachado/AZIMUTH
+
+**Gallery**
+
+- Three Azimuth app screens: sign-in, map with a buoy's track and reports
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP of the 4th semester of Multiplatform Software Development, at Fatec Jacareí, in 2025.1. Azimuth transmits, receives, stores and shows on a map the location of buoys (drifters), with data captured by an Arduino board.
+
+## My role
+
+I was responsible for developing the mobile app, in the 5-person team, focusing on:
+
+- Rendering and handling maps, with buoy markers and the location history line.
+- The feature to locate a buoy, with state managed in Redux.
+- Home screens, navigation and the filters tab.
+- Generating and downloading location reports in CSV.
+
+## Solution
+
+A mobile app that consumes a GraphQL API with the positions sent by the buoys and shows each buoy's current position and path on the map.
+
+## Technical decisions
+
+App in React Native with Expo, TypeScript, Redux Toolkit, React Navigation and react-native-maps. Backend in Node.js with Express, GraphQL (Apollo Server) and MongoDB, with JWT authentication. Positions are captured by an Arduino.
+
+## Outcome
+
+Project delivered in 3 sprints, from April to June 2025. The code is in the [project repository](https://github.com/jacksonrcmachado/AZIMUTH).
+
+---
+
+## Project: Kicker IQ
+
+5th-semester ABP: physical performance analysis system for football players, with player profiles generated by Machine Learning.
+
+**Fact sheet**
+
+- Role: Machine Learning
+- Duration: 2 months
+- Team: 7 people
+- Status: Completed
+- Stack - Frontend: TypeScript, Next.js, React, Tailwind CSS
+- Stack - Backend: TypeScript, Node.js, Express, MongoDB, PostgreSQL, ONNX Runtime
+- Stack - Infra and tooling: Python, scikit-learn, Docker, Jest
+
+**Links**
+
+- Repository: https://github.com/Steel-Hard/Kicker_IQ
+
+**Gallery**
+
+- Scatter plot with four groups of athlete profiles and the centroids marked
+
+**Documentation**
+
+### README.md
+
+## Context
+
+ABP of the 5th semester of Multiplatform Software Development, at Fatec Jacareí, in 2026.1, with the Steel Hard team. Kicker IQ is a prototype system to monitor and analyze the physical performance of football players and support the coaching staff's decisions.
+
+## My role
+
+I was part of the Machine Learning group, in a 7-person team:
+
+- I trained the K-Means model that groups players into physical performance profiles from session metrics.
+- I exported the model to ONNX and brought to the team repository the service that runs inference in Node.js.
+- I integrated the model service with the system's new database and created new routes for the rest of the application to use.
+
+The first version of the model I built is in the [Player Profile Clustering](project:01a1323d-b9bc-73c0-8bac-2e93e30ee193) project.
+
+## Solution
+
+A web system that imports match data, groups players into profiles, compares athletes, detects performance drops and shows everything in dashboards, including on mobile.
+
+## Technical decisions
+
+Models are trained in Python with scikit-learn and served by Node.js microservices with ONNX Runtime, with no Python in production. The frontend uses Next.js with Tailwind CSS, and the backend uses Node.js, Express, MongoDB and PostgreSQL, all with Docker. The repositories are in the Steel Hard organization: the [main one](https://github.com/Steel-Hard/Kicker_IQ), the [K-Means model](https://github.com/Steel-Hard/Kicker_IQ-model-kmeans) and the [model service](https://github.com/Steel-Hard/Kicker_IQ-model-service).
+
+## Outcome
+
+Project delivered in 3 sprints, from April to June 2026, with every backlog requirement done.
 
 ---

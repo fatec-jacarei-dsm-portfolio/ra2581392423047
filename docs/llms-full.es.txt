@@ -78,6 +78,10 @@ Gestión y control de los datos de asistencia de los grupos, con formato y organ
 
 Período: 2023-02 - actual
 
+Inicio en 2023 en la Fatec São José dos Campos
+
+Grupo del 1.er semestre de 2024 en la Fatec Jacareí
+
 Finalización prevista en 2027
 
 6.º semestre
@@ -177,7 +181,6 @@ Curso de informática, con actuación como monitor ayudando a profesores y alumn
 # Luiz Felipe dos Santos
 
 São José dos Campos / Jacareí
-https://fatec-jacarei-dsm-portfolio.github.io/ra2581392423047/es/contact
 github.com/felipe-sant
 linkedin.com/in/lfelipesant
 
@@ -209,6 +212,7 @@ Responsable de la gestión y el control de las faltas de los grupos, con seguimi
 
 **Fatec – Faculdade de Tecnologia do Estado de São Paulo** (2023 – 2027) — En curso, 6.º semestre
 Tecnólogo en Desarrollo de Software Multiplataforma — finalización prevista para 2027
+Inicio en 2023 en la Fatec São José dos Campos; grupo del 1.er semestre de 2024 en la Fatec Jacareí
 
 Sólidos conocimientos en TypeScript y frameworks como React, con experiencia en bases de datos SQL y NoSQL, consumo e integración de APIs internas y externas, programación orientada a objetos y buenas prácticas de organización de código (incluyendo pruebas automatizadas). Desarrollo de proyectos académicos y en alianza con empresas utilizando la metodología ágil Scrum. En el 6.º semestre, fui Scrum Master y desarrollador principal de ProconChat Jacareí, un chatbot de WhatsApp hecho en alianza con el PROCON de Jacareí.
 
@@ -274,7 +278,7 @@ Simulador de ruta de vuelo entre dos puntos de Brasil, con la trayectoria real s
 
 ## Contexto
 
-Proyecto académico para practicar cálculo geográfico e integración entre frontend y backend: simular una ruta de vuelo real entre dos puntos aleatorios de Brasil, teniendo en cuenta la curvatura de la Tierra en lugar de una línea recta en un plano cartesiano.
+Proyecto personal para practicar cálculo geográfico e integración entre frontend y backend: simular una ruta de vuelo real entre dos puntos aleatorios de Brasil, teniendo en cuenta la curvatura de la Tierra en lugar de una línea recta en un plano cartesiano.
 
 ## Mi rol
 
@@ -529,7 +533,7 @@ Aplicación de control de gastos personales con CRUD completo (crear, listar, ed
 
 ## Contexto
 
-Proyecto académico para practicar operaciones CRUD completas (crear, listar, editar, eliminar) con una base de datos NoSQL, construyendo tanto el frontend como la API.
+Proyecto personal para practicar operaciones CRUD completas (crear, listar, editar, eliminar) con una base de datos NoSQL, construyendo tanto el frontend como la API.
 
 ## Mi rol
 
@@ -628,7 +632,7 @@ Conversor de unidades de longitud, peso y temperatura, con interfaz simple e int
 
 ## Contexto
 
-Proyecto académico para practicar el manejo de estado y formularios en React: convertir entre sí unidades de longitud, peso y temperatura.
+Proyecto personal para practicar el manejo de estado y formularios en React: convertir entre sí unidades de longitud, peso y temperatura.
 
 ## Mi rol
 
@@ -771,7 +775,7 @@ curl -X POST http://localhost:3000/api/match/predict \
 
 ## Proyecto: ProconChat Jacareí
 
-Chatbot de WhatsApp que orienta al consumidor por los flujos del PROCON de Jacareí y agenda atención presencial, con panel web para el equipo e IA local.
+ABP del 6.º semestre: chatbot de WhatsApp que guía al consumidor por los flujos del PROCON de Jacareí, con panel web e IA local.
 
 **Ficha técnica**
 
@@ -786,7 +790,6 @@ Chatbot de WhatsApp que orienta al consumidor por los flujos del PROCON de Jacar
 **Enlaces**
 
 - Repositorio: https://github.com/Steel-Hard/ProconChat_Jacarei
-- Demostración: https://3.150.166.93.sslip.io
 
 **Galería**
 
@@ -945,5 +948,324 @@ Abre Claude Code en el repositorio y ejecuta `/team-setup`. La sesión principal
 | `--check`          | Comprueba que el catálogo, los archivos y los perfiles del kit sean coherentes, sin aplicar nada.                 |
 
 Los repositorios de herramientas, scripts y contenido, sin stack detectable, usan `--profile tooling`.
+
+---
+
+## Proyecto: Covidinho
+
+ABP del 1.er semestre: sitio con datos y gráficos sobre la COVID persistente en el Valle del Paraíba, hecho con Vanguarda para apoyar notas periodísticas.
+
+**Ficha técnica**
+
+- Función: Full stack
+- Duración: 3 meses
+- Equipo: 8 personas
+- Estado: Concluido
+- Stack - Frontend: JavaScript, HTML5, CSS3, Jinja2
+- Stack - Backend: Python, Flask, MySQL
+- Stack - Infra y herramientas: Figma, Git
+
+**Enlaces**
+
+- Repositorio: https://github.com/Equipe-CodeLand/API-2023.1
+
+**Galería**
+
+- Página de inicio de Covidinho con el título Covid Longa e ilustraciones del virus
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP (aprendizaje por proyecto integrado, llamado API en la Fatec São José dos Campos) del 1.er semestre de Desarrollo de Software Multiplataforma, en 2023.1, con el Equipo CodeLand. La socia fue Vanguarda, que quería un sitio fácil de usar con datos sobre la COVID persistente en el Valle del Paraíba para que los periodistas escribieran nuevas notas.
+
+## Mi rol
+
+Fui desarrollador en el equipo Scrum de 8 personas, con 44 commits en el proyecto:
+
+- Reuní los datos de venta de medicamentos usados contra la COVID y armé el gráfico de esas ventas.
+- Armé la base del sitio en Flask: estructura de carpetas, HTML y CSS base, barra de navegación, pie de página, logo y página de inicio.
+- Organicé el CSS de las páginas y me encargué de casi toda la adaptación a pantallas, incluidos los gráficos.
+- Hice la lectura de los archivos CSV de datos y mantuve el README con sprints, backlog y los pasos para ejecutar el proyecto.
+
+## Solución
+
+Un sitio con páginas sobre la enfermedad, investigación y datos por ciudad, con gráficos hechos a partir de planillas públicas y un formulario de comentarios guardado en la base de datos.
+
+## Decisiones técnicas
+
+Backend en Python con Flask y plantillas Jinja2, base de datos MySQL para los comentarios y datos leídos de archivos CSV. El frontend usa HTML, CSS y JavaScript, sin framework.
+
+## Resultado
+
+Proyecto concluido y entregado al final del semestre, en 4 sprints. El código está en el [repositorio del Equipo CodeLand](https://github.com/Equipe-CodeLand/API-2023.1).
+
+---
+
+## Proyecto: CallNet
+
+ABP del 2.º semestre: sistema de tickets de soporte para internet fija, con pantallas de cliente, agente y administrador e informes.
+
+**Ficha técnica**
+
+- Función: Full stack
+- Duración: 3 meses
+- Equipo: 7 personas
+- Estado: Concluido
+- Stack - Frontend: TypeScript, React, Materialize CSS, React Google Charts
+- Stack - Backend: TypeScript, Node.js, Express, TypeORM, MySQL, JWT
+- Stack - Infra y herramientas: Figma, Git
+
+**Enlaces**
+
+- Repositorio: https://github.com/Equipe-CodeLand/API-2023.2
+
+**Galería**
+
+- Pantalla de inicio de sesión de CallNet con el logo de globo y los campos de correo y contraseña
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP (llamado API en la Fatec São José dos Campos) del 2.º semestre de Desarrollo de Software Multiplataforma, en 2023.2, con el Equipo CodeLand. El desafío era un sistema de gestión de llamadas de servicio, con planificación, seguimiento y control de la atención. CallNet se enfoca en problemas de internet fija.
+
+## Mi rol
+
+Fui desarrollador full stack en el equipo de 7 personas, con 33 commits entre frontend y backend:
+
+- Hice el encabezado con menú hamburguesa y enlaces que cambian según la página.
+- Hice la pantalla de inicio de sesión y, en el backend, la verificación de correo y contraseña y la comprobación del tipo de usuario.
+- Hice las pantallas de inicio de cliente y administrador, la sección de problemas comunes del cliente y estandaricé el CSS de las tres vistas.
+- Hice el informe del administrador, con gráficos de tickets por prioridad, tema y turno y de tiempo promedio, conectados a la base de datos y con filtro por tema y período.
+
+## Solución
+
+Un sistema web con tres vistas (cliente, agente y administrador) para abrir, atender y seguir tickets, además de informes analíticos para el administrador.
+
+## Decisiones técnicas
+
+Frontend en React con TypeScript y Materialize CSS, con gráficos de React Google Charts. Backend en Node.js con Express, TypeORM y MySQL, con autenticación por JWT. Frontend y backend están en repositorios separados: [frontend](https://github.com/Equipe-CodeLand/API-2023.2-Front-End) y [backend](https://github.com/Equipe-CodeLand/API-2023.2-Back-End).
+
+## Resultado
+
+Proyecto concluido en 4 sprints, con los informes de cada sprint en el [repositorio principal](https://github.com/Equipe-CodeLand/API-2023.2).
+
+---
+
+## Proyecto: Gestión de Activos
+
+ABP del 3.er semestre: plataforma de gestión de activos de una empresa, con registro, historial de mantenimientos, dashboard y alertas de vencimiento.
+
+**Ficha técnica**
+
+- Función: Full stack
+- Duración: 3 meses
+- Equipo: 7 personas
+- Estado: Concluido
+- Stack - Frontend: TypeScript, React, CSS Modules, Bootstrap
+- Stack - Backend: Java, Spring Boot, Spring Security, MySQL, JWT
+- Stack - Infra y herramientas: Maven, Figma, Git
+
+**Enlaces**
+
+- Repositorio: https://github.com/Equipe-CodeLand/API-2024.1
+
+**Galería**
+
+- Lista de activos con filtros por estado y la etiqueta de vencido, disponible u ocupado en cada ítem
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP (llamado API en la Fatec São José dos Campos) del 3.er semestre de Desarrollo de Software Multiplataforma, en 2024.1, con el Equipo CodeLand. El objetivo era una plataforma de gestión de los activos de una empresa, con registro, historial de mantenimientos y un dashboard con indicadores.
+
+## Mi rol
+
+Fui desarrollador full stack en el equipo de 7 personas, con más de 100 commits entre frontend y backend:
+
+- Armé la base del frontend: rutas, barra de navegación con menú hamburguesa y CSS Modules.
+- Hice las páginas de activos (lista, detalles, edición, mantenimientos próximos e indicador de disponibilidad) y de usuarios (lista, detalles y filtros), conectadas al backend.
+- En el backend en Java, creé las rutas de listado de activos y usuarios y la actualización de activos, y corregí el activo que no volvía a quedar disponible al terminar el mantenimiento.
+- Hice el sistema de notificaciones de activos vencidos o por vencer y de mantenimientos que van a empezar o terminar, con historial.
+
+## Solución
+
+Una plataforma web para registrar activos y usuarios, anotar mantenimientos, seguir indicadores en un dashboard y recibir alertas de vencimiento.
+
+## Decisiones técnicas
+
+Frontend en React con TypeScript, CSS Modules y Bootstrap. Backend en Java con Spring Boot (Web, Data JPA, Security y Mail), JWT y MySQL, con stored procedure y transacción en la actualización de activos. Frontend y backend están en repositorios separados: [frontend](https://github.com/Equipe-CodeLand/API-2024.1-Front-End) y [backend](https://github.com/Equipe-CodeLand/API-2024.1-Back-End).
+
+## Resultado
+
+Proyecto concluido en 4 sprints, con informes en la [wiki del repositorio principal](https://github.com/Equipe-CodeLand/API-2024.1/wiki).
+
+---
+
+## Proyecto: VitalU
+
+ABP del 2.º semestre, recursado en la Fatec Jacareí: food tracker para registrar comidas, calcular calorías y seguir el consumo diario.
+
+**Ficha técnica**
+
+- Función: Full stack
+- Duración: 2 meses
+- Equipo: 6 personas
+- Estado: Concluido
+- Stack - Frontend: TypeScript, React, Vite, styled-components, Recharts
+- Stack - Backend: TypeScript, Node.js, Express, PostgreSQL, JWT
+- Stack - Infra y herramientas: ESLint, Figma, Trello
+
+**Enlaces**
+
+- Repositorio: https://github.com/Steel-Hard/VitalU
+
+**Galería**
+
+- Página de perfil de VitalU con los datos del cuerpo y la lista de alimentos del día
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP del 2.º semestre de Desarrollo de Software Multiplataforma, recursado en la Fatec Jacareí en 2024.2 después de mi traslado, con el equipo Steel Hard. VitalU es un food tracker: el usuario registra los datos del cuerpo y las comidas, y el sistema calcula las calorías y muestra el consumo diario.
+
+## Mi rol
+
+Fui desarrollador full stack en el equipo de 6 personas, con 18 commits:
+
+- Hice la página de perfil, con foto, nombre, información y alimentos del día, adaptada para tableta.
+- Conecté el perfil a la base de datos y creé en el backend las rutas de datos del usuario y de alimentos por fecha.
+- Hice la lista de alimentos consumidos en el día, con navegación a los días anteriores.
+- Hice el botón de cerrar sesión, el campo de cálculo de la tasa basal y corregí el perfil de usuario sin registros.
+
+## Solución
+
+Una aplicación web para registrar comidas y seguir calorías y consumo diario en informes con gráficos.
+
+## Decisiones técnicas
+
+Frontend en React con TypeScript, Vite, styled-components y gráficos con Recharts. Backend en Node.js con Express, PostgreSQL y autenticación por JWT. Frontend y backend están en el mismo [repositorio](https://github.com/Steel-Hard/VitalU).
+
+## Resultado
+
+Proyecto entregado en 3 sprints, de septiembre a octubre de 2024.
+
+---
+
+## Proyecto: Azimuth
+
+ABP del 4.º semestre: aplicación móvil que muestra en un mapa la ubicación de boyas en tiempo real, con historial e informes en CSV.
+
+**Ficha técnica**
+
+- Función: Desarrollador de la aplicación móvil
+- Duración: 3 meses
+- Equipo: 5 personas
+- Estado: Concluido
+- Stack - Frontend: TypeScript, React Native, Expo, Redux Toolkit, react-native-maps
+- Stack - Backend: TypeScript, Node.js, Express, GraphQL, MongoDB
+- Stack - Infra y herramientas: Jest, Arduino
+
+**Enlaces**
+
+- Repositorio: https://github.com/jacksonrcmachado/AZIMUTH
+
+**Galería**
+
+- Tres pantallas de la aplicación Azimuth: entrada, mapa con el rastro de una boya e informes
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP del 4.º semestre de Desarrollo de Software Multiplataforma, en la Fatec Jacareí, en 2025.1. Azimuth transmite, recibe, guarda y muestra en un mapa la ubicación de boyas (derivadores), con los datos capturados por una placa Arduino.
+
+## Mi rol
+
+Fui el responsable del desarrollo de la aplicación móvil, en el equipo de 5 personas, con foco en:
+
+- Renderizado y manejo de mapas, con marcadores de las boyas y la línea del historial de ubicación.
+- La función de ubicar una boya, con el estado gestionado en Redux.
+- Pantallas iniciales, navegación y pestaña de filtros.
+- Generación y descarga de informes de ubicación en CSV.
+
+## Solución
+
+Una aplicación móvil que consume una API GraphQL con las posiciones enviadas por las boyas y muestra la posición actual y el recorrido de cada una en el mapa.
+
+## Decisiones técnicas
+
+Aplicación en React Native con Expo, TypeScript, Redux Toolkit, React Navigation y react-native-maps. Backend en Node.js con Express, GraphQL (Apollo Server) y MongoDB, con autenticación por JWT. La captura de las posiciones la hace un Arduino.
+
+## Resultado
+
+Proyecto entregado en 3 sprints, de abril a junio de 2025. El código está en el [repositorio del proyecto](https://github.com/jacksonrcmachado/AZIMUTH).
+
+---
+
+## Proyecto: Kicker IQ
+
+ABP del 5.º semestre: sistema de análisis del rendimiento físico de futbolistas, con perfiles de jugadores generados por Machine Learning.
+
+**Ficha técnica**
+
+- Función: Machine Learning
+- Duración: 2 meses
+- Equipo: 7 personas
+- Estado: Concluido
+- Stack - Frontend: TypeScript, Next.js, React, Tailwind CSS
+- Stack - Backend: TypeScript, Node.js, Express, MongoDB, PostgreSQL, ONNX Runtime
+- Stack - Infra y herramientas: Python, scikit-learn, Docker, Jest
+
+**Enlaces**
+
+- Repositorio: https://github.com/Steel-Hard/Kicker_IQ
+
+**Galería**
+
+- Gráfico de dispersión con cuatro grupos de perfiles de atletas y los centroides marcados
+
+**Documentación**
+
+### README.md
+
+## Contexto
+
+ABP del 5.º semestre de Desarrollo de Software Multiplataforma, en la Fatec Jacareí, en 2026.1, con el equipo Steel Hard. Kicker IQ es un prototipo de sistema para monitorear y analizar el rendimiento físico de futbolistas y apoyar las decisiones del cuerpo técnico.
+
+## Mi rol
+
+Formé parte del grupo de Machine Learning, en un equipo de 7 personas:
+
+- Entrené el modelo K-Means que agrupa a los jugadores en perfiles de rendimiento físico a partir de las métricas de sesión.
+- Exporté el modelo a ONNX y llevé al repositorio del equipo el servicio que ejecuta la inferencia en Node.js.
+- Integré el servicio de modelos con la nueva base de datos del sistema y creé nuevas rutas para que el resto de la aplicación las use.
+
+La primera versión del modelo que desarrollé está en el proyecto [Player Profile Clustering](project:01a1323d-b9bc-73c0-8bac-2e93e30ee193).
+
+## Solución
+
+Un sistema web que importa los datos de los partidos, agrupa a los jugadores en perfiles, compara atletas, detecta caídas de rendimiento y muestra todo en dashboards, también en el celular.
+
+## Decisiones técnicas
+
+Los modelos se entrenan en Python con scikit-learn y se sirven por microservicios en Node.js con ONNX Runtime, sin Python en producción. El frontend usa Next.js con Tailwind CSS, y el backend usa Node.js, Express, MongoDB y PostgreSQL, todo con Docker. Los repositorios están en la organización Steel Hard: el [principal](https://github.com/Steel-Hard/Kicker_IQ), el del [modelo K-Means](https://github.com/Steel-Hard/Kicker_IQ-model-kmeans) y el del [servicio de modelos](https://github.com/Steel-Hard/Kicker_IQ-model-service).
+
+## Resultado
+
+Proyecto entregado en 3 sprints, de abril a junio de 2026, con todos los requisitos del backlog concluidos.
 
 ---

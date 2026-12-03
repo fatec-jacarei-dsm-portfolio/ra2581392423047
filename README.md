@@ -3,6 +3,9 @@
 Repositório do aluno **LUIZ FELIPE DOS SANTOS** (RA 2581392423047), do curso de Desenvolvimento de
 Software Multiplataforma da Fatec Jacareí, para a entrega do portfólio.
 
+**Turma:** 1º semestre de 2024, na Fatec Jacareí. Comecei o curso
+em 2023, na Fatec São José dos Campos, e ao me transferir para Jacareí refiz alguns semestres.
+
 **Acesse o portfólio:** <https://fatec-jacarei-dsm-portfolio.github.io/ra2581392423047/>
 
 <picture>
@@ -10,11 +13,17 @@ Software Multiplataforma da Fatec Jacareí, para a entrega do portfólio.
   <img src="docs/readme/home-light.png" alt="Tela Início do portfólio: status atual, título com a função e os botões Ver projetos e Baixar CV" width="100%">
 </picture>
 
+## Pitch do 6º semestre
+
+Apresentação do ProconChat Jacareí, projeto da ABP do 6º semestre, no YouTube:
+
+[![Pitch do ProconChat Jacareí, ABP do 6º semestre](https://img.youtube.com/vi/VKNxAuCcAuQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=VKNxAuCcAuQ)
+
 ## Versão publicada
 
-A versão publicada é a **v1.4.1**, gerada a partir do commit
-[`bc96e47`](https://github.com/felipe-sant/portfolio-frontend/commit/bc96e47) do repositório de origem
-([release v1.4.1](https://github.com/felipe-sant/portfolio-frontend/releases/tag/v1.4.1)). O mesmo
+A versão publicada é a **v1.5.0**, gerada a partir do commit
+[`08f3e53`](https://github.com/felipe-sant/portfolio-frontend/commit/08f3e53) do repositório de origem
+([release v1.5.0](https://github.com/felipe-sant/portfolio-frontend/releases/tag/v1.5.0)). O mesmo
 dado está na mensagem do último commit deste repositório, na linha `Origem:`.
 
 ## Sobre o projeto
@@ -58,7 +67,7 @@ O código-fonte e o histórico de desenvolvimento ficam em
 repositório recebe apenas o resultado do build, na pasta `docs/`, publicado no GitHub Pages.
 
 A cada versão nova do portfólio, o workflow
-[`fatec-pages.yml`](https://github.com/felipe-sant/portfolio-frontend/blob/v1.4.1/.github/workflows/fatec-pages.yml)
+[`fatec-pages.yml`](https://github.com/felipe-sant/portfolio-frontend/blob/v1.5.0/.github/workflows/fatec-pages.yml)
 do repositório de origem gera o build e atualiza a pasta `docs/` e este `README.md` aqui. Por isso,
 **alterações feitas diretamente em `docs/` ou neste arquivo são sobrescritas** na próxima publicação.
 

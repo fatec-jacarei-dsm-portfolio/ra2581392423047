@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./schemas-CdJTNMgp.js";function n(n){return e({items:t(n)})}export{n as default};
